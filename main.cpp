@@ -85,7 +85,7 @@ int main() {
 
                 book.add(Student(roll, name, marks));
 
-                cout << "Student added successfully!\n";
+                cout << "Student added successfully! Welcome to Grade Manager.\n";
             }
             else if (choice == "2") {
                 const Student* s = book.find(ask("Roll: "));
